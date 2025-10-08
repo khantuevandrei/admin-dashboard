@@ -106,16 +106,52 @@ h1 {
   gap: 5px;
 }
 
-/* Search */
-.search {
+/* top-one */
+.top-one {
   grid-column: 2 / 3;
   grid-row: 1 / 2;
   border: 1px solid;
   background-color: white;
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  align-items: center;
 }
 
-/* User */
-.user {
+.top-one img {
+  height: 25px;
+  width: auto;
+}
+
+.search {
+  display: flex;
+  gap: 1rem;
+  padding-left: 2rem;
+}
+.search > input {
+  width: 80%;
+  border: none;
+  border-radius: 1rem;
+  background-color: rgb(235, 235, 235);
+}
+
+.profile {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 2rem;
+  font-family: 'PT Sans Bold';
+  font-size: 0.8rem;
+}
+
+#profile-pic {
+  height: 40px;
+  width: auto;
+  border-radius: 100%;
+}
+
+/* top-two */
+.top-two {
   grid-column: 2 / 3;
   grid-row: 2 / 3;
     border: 1px solid;
@@ -126,6 +162,6 @@ h1 {
 .contents {
   grid-column: 2 / 3;
   grid-row: 3 / 4;
-  background-color: #f2e9e4;
+  background-color: rgb(235, 235, 235);
   border: 1px solid;
 }
