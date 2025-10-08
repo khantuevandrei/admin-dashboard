@@ -164,7 +164,7 @@ h1 {
   display: grid;
   grid-template-columns: 1fr 8fr repeat(3, 2fr);
   align-items: center;
-  padding: 0 2rem;
+  padding: 0 2rem 1rem;
   font-family: 'PT Sans Bold';
   box-shadow: 0px 0px 8px black;
   z-index: 1;
