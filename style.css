@@ -10,26 +10,39 @@ body {
   grid-template-rows: 1fr 1fr 10fr;
 }
 
+/* Sidebar */
 .sidebar {
   grid-column: 1 / 2;
   grid-row: 1 / 4;
-  background-color: rgb(139, 190, 255);
+  background-color: blue;
+  padding: 1rem;
   border: 1px solid;
 }
 
+.sidebar-top {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+h1 {
+  margin: 0;
+  color: white;
+  font-size: 2rem;
+}
+
+/* Dashboard Logo */
 .sidebar-top > div {
   display: grid;
   grid-template-columns: 1fr 1fr;
   grid-template-rows: repeat(5, 1fr);
-  gap: 2px;
-  width: 1rem;
-  height: 1rem;
+  gap: 3px;
+  width: 40px;
+  height: 40px;
 }
-
 .sidebar-top > div > div {
   background-color: white;
 }
-
 .sidebar-top > div > div:first-child {
   grid-column: 1 / 2;
   grid-row: 1 / 4;
@@ -47,6 +60,7 @@ body {
   grid-row: 3 / 6;
 }
 
+/* Search */
 .search {
   grid-column: 2 / 3;
   grid-row: 1 / 2;
@@ -54,6 +68,7 @@ body {
 
 }
 
+/* User */
 .user {
   grid-column: 2 / 3;
   grid-row: 2 / 3;
@@ -61,6 +76,7 @@ body {
 
 }
 
+/* Contents */
 .contents {
   grid-column: 2 / 3;
   grid-row: 3 / 4;
